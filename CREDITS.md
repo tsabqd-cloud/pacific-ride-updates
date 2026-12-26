@@ -20,6 +20,10 @@ Music, all CC0 1.0, files unchanged: "Funked Up" by Joth (https://opengameart.or
 
 three.js (MIT). The Windows program uses Electron (MIT) and Chromium; their licence files are installed with it. Everything else, including bikes, rider, buildings, other cars, signs and sounds, is made in code for this project.
 
+## Opening card
+
+The card reads "claude studios" at the project owner's request. Pacific Ride is not an official Claude or Anthropic product and is not endorsed by Anthropic. Claude and the Claude logo are trademarks of Anthropic. The logo shape was traced from a picture supplied by the project owner; no licence to the mark is claimed. The lettering is outlined from Instrument Sans (SIL Open Font License 1.1).
+
 ## People
 
 The rider, race opponents and packed crowd characters are derived from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (simplified, re-rigged and retextured by `tools/build-people.mjs` and `tools/build-people.py`). Files: `public/scan/people.json`, `crowd.webp`, `rider_*.jpg`, `face_*.jpg`. Licence:

@@ -1,0 +1,50 @@
+# Credits
+
+## Attribution required
+
+**Car Concept**, © 2024 Darmstadt Graphics Group GmbH, model and textures by Eric Chadwick. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). Source: [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept).
+Changes made: interior, engine, plates and logos removed, meshes simplified into two levels of detail, materials replaced. Built by `tools/build-car.mjs` into `public/scan/car.json`. The game shows this credit under How to ride.
+
+## CC0 (no attribution required, given anyway)
+
+Files were fetched from a GitHub mirror (`zuujis-cc0`) because the original sites were not reachable from the build machine. `tools/build-assets.py` packs them into `public/scan`.
+
+- **Poly Haven** textures: brushed_concrete, coast_sand_01, concrete_wall_008, leafy_grass, palm_tree_bark, plywood, red_brick_03, sandy_gravel_02, white_stucco_02
+- **Poly Haven** HDRIs, skies: autumn_field_puresky, hilly_terrain_01_puresky, kloppenheim_06_puresky
+- **Poly Haven** HDRIs, rooms behind windows: decor_shop, lythwood_room, gear_store, poly_haven_studio, witsand_woolshop, hotel_room, comfy_cafe, small_empty_room_1
+- **ambientCG**: Asphalt015, Asphalt021, LeafSet002, ManholeCover006, RoofingTiles012B
+
+## Libraries
+
+Music, all CC0 1.0, files unchanged: "Funked Up" by Joth (https://opengameart.org/content/funked-up), "Empty Stretch" (https://opengameart.org/content/empty-stretch) and "Barriers" (https://opengameart.org/content/barriers) by Zane Little Music. Download records: `public/audio/music/credits.json`.
+
+three.js (MIT). The Windows program uses Electron (MIT) and Chromium; their licence files are installed with it. Everything else, including bikes, rider, buildings, other cars, signs and sounds, is made in code for this project.
+
+## People
+
+The rider, race opponents and packed crowd characters are derived from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (simplified, re-rigged and retextured by `tools/build-people.mjs` and `tools/build-people.py`). Files: `public/scan/people.json`, `crowd.webp`, `rider_*.jpg`, `face_*.jpg`. Licence:
+
+```
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+```

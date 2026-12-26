@@ -22,7 +22,7 @@ three.js (MIT). The Windows program uses Electron (MIT) and Chromium; their lice
 
 ## Opening card
 
-The card reads "claude studios" at the project owner's request. Pacific Ride is not an official Claude or Anthropic product and is not endorsed by Anthropic. Claude and the Claude logo are trademarks of Anthropic. The logo shape was traced from a picture supplied by the project owner; no licence to the mark is claimed. The lettering is outlined from Instrument Sans (SIL Open Font License 1.1).
+The card reads "claude studios" at the project owner's request. Pacific Ride is not an official Claude or Anthropic product and is not endorsed by Anthropic. Claude and the Claude logo are trademarks of Anthropic. The logo shape was traced from a picture supplied by the project owner; no licence to the mark is claimed. The lettering is outlined from Fredoka (SIL Open Font License 1.1).
 
 ## People
 

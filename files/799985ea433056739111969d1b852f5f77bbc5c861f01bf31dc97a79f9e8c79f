@@ -1,1 +1,0 @@
-import{t}from"./jolt-physics.wasm-compat-V-chPm9B.js";var e=t(((t,e)=>{e.exports={}}));export default e();

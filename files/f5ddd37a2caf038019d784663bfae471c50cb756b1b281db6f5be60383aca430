@@ -1,0 +1,122 @@
+{
+  "note": "Files are unchanged from the source. Volume is matched at playback.",
+  "songs": [
+    {
+      "file": "menu_funked_up.mp3",
+      "title": "Funked Up",
+      "creator": "Joth",
+      "source": "https://opengameart.org/content/funked-up",
+      "licence": "CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloaded": "2026-12-26",
+      "sha256": "57cd81254a0f4e068535c5421f93b586514332ad2377f81aea190dd91659fff3"
+    },
+    {
+      "file": "radio_empty_stretch.mp3",
+      "title": "Empty Stretch",
+      "creator": "Zane Little Music",
+      "source": "https://opengameart.org/content/empty-stretch",
+      "licence": "CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloaded": "2026-12-26",
+      "sha256": "ec9a3b660a412cc6a8aec43031f26b633320de95217769b0261093036b441238"
+    },
+    {
+      "file": "radio_barriers.mp3",
+      "title": "Barriers",
+      "creator": "Zane Little Music",
+      "source": "https://opengameart.org/content/barriers",
+      "licence": "CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/",
+      "downloaded": "2026-12-26",
+      "sha256": "b31722165f6e9461da157bfaefa37fd64db0ec0fe853470dff481b5db5ac964a"
+    },
+    {
+      "file": "radio_west_coast_background.mp3",
+      "title": "West Coast Background Music",
+      "creator": "saavane",
+      "source": "https://pixabay.com/music/beats-west-coast-background-music-138501/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "4795151ea4defcb9f93d432a03421195ffd900eb3d0cf367289b418db6c0f388"
+    },
+    {
+      "file": "radio_on_the_ride.mp3",
+      "title": "On The Ride",
+      "creator": "OctoSound",
+      "source": "https://pixabay.com/music/funk-on-the-ride-173724/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "87df72fdd23c9ff01aaa81b66d94466991e50f31b8c6b98ccdef962a8c7e30b3"
+    },
+    {
+      "file": "radio_west_coast.mp3",
+      "title": "West Coast",
+      "creator": "ArtIssizm",
+      "source": "https://pixabay.com/music/trap-west-coast-201590/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "9ed6321996ba66c03008e4b87451d82097955e294059d4df5a7db90ee10e10ef"
+    },
+    {
+      "file": "radio_ds_tales.mp3",
+      "title": "DS Tales (Cinematic West Coast Rap Jam)",
+      "creator": "Kond1",
+      "source": "https://pixabay.com/music/beats-ds-tales-cinematic-west-coast-rap-jam-193603/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "0d1c4cf5a304480b51e090cd52a75338b2db2eeb745c0e26296a71c3c209f990"
+    },
+    {
+      "file": "radio_eccentric_gfunk.mp3",
+      "title": "Eccentric West Coast Hip Hop",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-eccentric-west-coast-hip-hop-381601/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "20e2fcd981e5c67dcb160099b5e9348e25129f472836b1a3fe7da9bbc312ab09"
+    },
+    {
+      "file": "radio_natural_gfunk.mp3",
+      "title": "Natural West Coast Hip Hop",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-natural-west-coast-hip-hop-381617/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "772b050c603f95462ce5930fbd70d71a264e8964697d5e346652f7ec51b116bb"
+    },
+    {
+      "file": "radio_cruising_gfunk.mp3",
+      "title": "Cruising West Coast Hip Hop",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-cruising-west-coast-hip-hop-381610/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "14b4f6f0cf0e524e27b0c781c9eef4a3453a066bd3edd3aa8ea621c360971d18"
+    },
+    {
+      "file": "radio_west_coast_cruising.mp3",
+      "title": "West Coast Cruising",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-west-coast-cruising-381618/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "75257fd0fde3e146fc3e7ddd28900aa250368d6d2103e19795351641ab0c7fd0"
+    },
+    {
+      "file": "radio_gfunk_shake.mp3",
+      "title": "EPIC West Coast G Funk Type Beat Shake",
+      "creator": "5XBeatz",
+      "source": "https://pixabay.com/music/beats-epic-west-coast-g-funk-type-beat-shake-210671/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "3e2dfa659494494b4ba51ae9b8afc8a50008afbc934cffd64343bf28d223268b"
+    },
+    {
+      "file": "radio_sunset_drive.mp3",
+      "title": "Sunset Drive",
+      "creator": "SoulProdMusic",
+      "source": "https://pixabay.com/music/synthwave-sunset-drive-synthwave-hip-hop-instrumental-beat-242045/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "downloaded": "2026-12-26",
+      "sha256": "9c974ddd14213de19eb6c1fd726b00a8c6227851441af2eb8baa68998c013b68"
+    }
+  ]
+}

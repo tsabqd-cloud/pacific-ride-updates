@@ -3,7 +3,13 @@
 ## Attribution required
 
 **Car Concept**, © 2024 Darmstadt Graphics Group GmbH, model and textures by Eric Chadwick. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). Source: [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept).
-Changes made: interior, engine, plates and logos removed, meshes simplified into two levels of detail, materials replaced. Built by `tools/build-car.mjs` into `public/scan/car.json`. The game shows this credit under How to ride.
+Changes made: interior, engine, plates and logos removed, meshes simplified into two levels of detail, materials replaced. Built by `tools/build-car.mjs` into `assets/shapes/car.json`. The game shows this credit under How to ride.
+
+**Crowd recordings**: "Free Crowd Cheering Sounds" by Gregor Quendel (www.gregorquendel.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: https://opengameart.org/content/free-crowd-cheering-sounds
+
+**Announcer**: voice clips recorded and performed by Aimee Smith (www.aimeesmithva.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sources: https://opengameart.org/content/announcer-voice-pack-racing-female and https://opengameart.org/content/announcer-voice-pack-general-phrases-female
+
+Changes made to both: cut, faded, filtered, levelled and re-encoded by `tools/build-show-audio.sh` into `public/audio/show`. Applause there: "Applause in a large hall or church" by expl0it3r, CC0, https://opengameart.org/content/applause-in-a-large-hall-or-church
 
 ## CC0 (no attribution required, given anyway)
 
@@ -27,7 +33,7 @@ The card reads "claude studios" at the project owner's request. Pacific Ride is 
 
 ## People
 
-The riders (`Sports_Male_02`, `Sports_Male_03`, and the heads of `Sports_Female_01`, `Sports_Female_02` and `Sports_Male_04`), race opponents and packed crowd characters are derived from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (simplified, re-rigged and retextured by `tools/build-people.mjs` and `tools/build-people.py`). Files: `public/scan/people.json`, `crowd.webp`, `rider_*.jpg`, `face_*.jpg`. Licence:
+The riders (`Sports_Male_02`, `Sports_Male_03`, and the heads of `Sports_Female_01`, `Sports_Female_02` and `Sports_Male_04`), race opponents and packed crowd characters are derived from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (simplified, re-rigged and retextured by `tools/build-people.mjs` and `tools/build-people.py`). Files: `assets/shapes/people.json`, `crowd.webp`, `rider_*.jpg`, `face_*.jpg`. Licence:
 
 ```
 MIT License

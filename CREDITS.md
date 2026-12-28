@@ -26,7 +26,7 @@ The card reads "claude studios" at the project owner's request. Pacific Ride is 
 
 ## People
 
-The two riders (`Sports_Male_02`, `Sports_Male_03`), race opponents and packed crowd characters are derived from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (simplified, re-rigged and retextured by `tools/build-people.mjs` and `tools/build-people.py`). Files: `public/scan/people.json`, `crowd.webp`, `rider_*.jpg`, `face_*.jpg`. Licence:
+The riders (`Sports_Male_02`, `Sports_Male_03`, and the heads of `Sports_Female_01`, `Sports_Female_02` and `Sports_Male_04`), race opponents and packed crowd characters are derived from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (simplified, re-rigged and retextured by `tools/build-people.mjs` and `tools/build-people.py`). Files: `public/scan/people.json`, `crowd.webp`, `rider_*.jpg`, `face_*.jpg`. Licence:
 
 ```
 MIT License

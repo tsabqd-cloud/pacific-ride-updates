@@ -12,6 +12,7 @@ Files were fetched from a GitHub mirror (`zuujis-cc0`) because the original site
 - **Poly Haven** textures: brushed_concrete, coast_sand_01, concrete_wall_008, leafy_grass, palm_tree_bark, plywood, red_brick_03, sandy_gravel_02, white_stucco_02
 - **Poly Haven** HDRIs, skies: autumn_field_puresky, hilly_terrain_01_puresky, kloppenheim_06_puresky
 - **Poly Haven** HDRIs, rooms behind windows: decor_shop, lythwood_room, gear_store, poly_haven_studio, witsand_woolshop, hotel_room, comfy_cafe, small_empty_room_1
+- **Poly Haven** models, rocks and trees of the open maps: namaqualand_boulder_03, namaqualand_boulder_04, boulder_01, island_tree_01, island_tree_02, tree_small_02, fir_sapling_medium
 - **ambientCG**: Asphalt015, Asphalt021, LeafSet002, ManholeCover006, RoofingTiles012B
 
 ## Libraries

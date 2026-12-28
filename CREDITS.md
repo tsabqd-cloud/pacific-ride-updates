@@ -11,6 +11,9 @@ Changes made: interior, engine, plates and logos removed, meshes simplified into
 
 Changes made to both: cut, faded, filtered, levelled and re-encoded by `tools/build-show-audio.sh` into `public/audio/show`. Applause there: "Applause in a large hall or church" by expl0it3r, CC0, https://opengameart.org/content/applause-in-a-large-hall-or-church
 
+**Athens map**: streets, squares, building outlines, trees and names © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). `src/world/data/athens.json` is a derivative database and is offered under the same licence; `research/athens/scripts/build_game_slice.py` makes it from the sources in `research/athens`. The game shows the credit on the map card and on the Athens map.
+Lie of the land: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
 ## CC0 (no attribution required, given anyway)
 
 Files were fetched from a GitHub mirror (`zuujis-cc0`) because the original sites were not reachable from the build machine. `tools/build-assets.py` packs them into `public/scan`.

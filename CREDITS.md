@@ -34,6 +34,16 @@ three.js (MIT). Jolt Physics by Jorrit Rouwe, through its JavaScript version Jol
 
 The card reads "claude studios" at the project owner's request. Pacific Ride is not an official Claude or Anthropic product and is not endorsed by Anthropic. Claude and the Claude logo are trademarks of Anthropic. The logo shape was traced from a picture supplied by the project owner; no licence to the mark is claimed. The lettering is outlined from Fredoka (SIL Open Font License 1.1).
 
+## Animals
+
+All [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed for the game (size, fewer triangles, colours, new movements). Details in `assets/wildlife/REGISTER.md`.
+
+- ["Giraffe"](https://sketchfab.com/3d-models/522c042aad9f4348a74c2985ec3f99f9) by BlueMesh
+- ["Wildebeest Run"](https://sketchfab.com/3d-models/5598c9d1b1d94d6b9054ef7241cb49a5) by adt104105
+- ["Paula the Antelope"](https://sketchfab.com/3d-models/a08d208d9ad74d41b35efe309c61aefd) by Eurypterus
+- ["female Spotted hyena"](https://sketchfab.com/3d-models/4559fe724ecb47c1af735fe464044af7) by Robert_the_whale
+- ["Seagull"](https://sketchfab.com/3d-models/dc42ffc81c86480e9e7f7752fa134174) by Dayvable
+
 ## People
 
 The riders (`Sports_Male_02`, `Sports_Male_03`, and the heads of `Sports_Female_01`, `Sports_Female_02` and `Sports_Male_04`), race opponents and packed crowd characters are derived from the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (simplified, re-rigged and retextured by `tools/build-people.mjs` and `tools/build-people.py`). Files: `assets/shapes/people.json`, `crowd.webp`, `rider_*.jpg`, `face_*.jpg`. Licence:

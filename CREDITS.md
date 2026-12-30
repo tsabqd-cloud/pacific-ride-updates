@@ -22,6 +22,7 @@ Files were fetched from a GitHub mirror (`zuujis-cc0`) because the original site
 - **Poly Haven** HDRIs, skies: autumn_field_puresky, hilly_terrain_01_puresky, kloppenheim_06_puresky
 - **Poly Haven** HDRIs, rooms behind windows: decor_shop, lythwood_room, gear_store, poly_haven_studio, witsand_woolshop, hotel_room, comfy_cafe, small_empty_room_1
 - **Poly Haven** models, rocks and trees of the open maps: namaqualand_boulder_03, namaqualand_boulder_04, boulder_01, island_tree_01, island_tree_02, tree_small_02, fir_sapling_medium
+- **Poly Haven** models, trees of streets and race woods, by Rob Tuytel and Rico Cilliers: pine_tree_01, fir_tree_01, jacaranda_tree
 - **Poly Haven** models and textures of the countryside: listed in `assets/nature/REGISTER.md`
 - **ambientCG**: Asphalt015, Asphalt021, LeafSet002, ManholeCover006, RoofingTiles012B
 

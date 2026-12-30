@@ -22,6 +22,7 @@ Files were fetched from a GitHub mirror (`zuujis-cc0`) because the original site
 - **Poly Haven** HDRIs, skies: autumn_field_puresky, hilly_terrain_01_puresky, kloppenheim_06_puresky
 - **Poly Haven** HDRIs, rooms behind windows: decor_shop, lythwood_room, gear_store, poly_haven_studio, witsand_woolshop, hotel_room, comfy_cafe, small_empty_room_1
 - **Poly Haven** models, rocks and trees of the open maps: namaqualand_boulder_03, namaqualand_boulder_04, boulder_01, island_tree_01, island_tree_02, tree_small_02, fir_sapling_medium
+- **Poly Haven** models and textures of the countryside: listed in `assets/nature/REGISTER.md`
 - **ambientCG**: Asphalt015, Asphalt021, LeafSet002, ManholeCover006, RoofingTiles012B
 
 ## Libraries
@@ -43,6 +44,41 @@ All [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed for the g
 - ["Paula the Antelope"](https://sketchfab.com/3d-models/a08d208d9ad74d41b35efe309c61aefd) by Eurypterus
 - ["female Spotted hyena"](https://sketchfab.com/3d-models/4559fe724ecb47c1af735fe464044af7) by Robert_the_whale
 - ["Seagull"](https://sketchfab.com/3d-models/dc42ffc81c86480e9e7f7752fa134174) by Dayvable
+- ["Elephant in the Rotunda"](https://sketchfab.com/3d-models/26ee59c981964681bf9f4e5eae2a3a26) by agancz (photo scan of the bull in the Smithsonian National Museum of Natural History)
+- ["Zebra Anatomy"](https://sketchfab.com/3d-models/c60aa3efb391448faa955426411d485a) by Shikaki_Naito
+- ["cow"](https://sketchfab.com/3d-models/dfa314a5b6bb4ec6b3fdbdc2ab59cbad) by rocket95
+- ["Free strong lioness - 4k"](https://sketchfab.com/3d-models/84d56e6cfcf247cb8fe468312f371677) by Pebegou
+- ["deer_full body"](https://sketchfab.com/3d-models/2205809f7e61444db62640b2d02c89f3) by zcxsad1
+- ["Boar"](https://sketchfab.com/3d-models/fdd9a3b960994ee3938f3ae45c2bcb37) by polynudj
+- ["Grey Wolf (Rigged and Animated)"](https://sketchfab.com/3d-models/56de4df672654ed599777d2980bf0f53) by rhcreations
+- ["Rabbit"](https://sketchfab.com/3d-models/073eef14ae3c4d06808498c3ba895e67) by Dakota.Hinkle
+- ["Cabra"](https://sketchfab.com/3d-models/fde82aba7c05402d8ad89c1de323527e) by NikolasKapa_19
+- ["Free Eagle"](https://sketchfab.com/3d-models/9f25e7c83840435396225970ba47b75e) by filip.hans.nyberg
+- ["Redhead Duck"](https://sketchfab.com/3d-models/14f196c232d14b4d819c9377463169ff) by cmp_innovation_studio (Carnegie Museum of Natural History)
+
+### Voices of the animals
+
+Recordings from [freesound.org](https://freesound.org), taken from the open data set [FSD50K](https://zenodo.org/record/4060432); cut, cleaned and set to one loudness by `tools/build-wild-sounds.py`.
+
+[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/):
+
+- [elephant](https://freesound.org/people/roubignolle/sounds/35142/) by roubignolle
+- [wildebeest](https://freesound.org/people/roubignolle/sounds/34699/) by roubignolle
+- [crickets](https://freesound.org/people/roubignolle/sounds/35147/) by roubignolle
+- [bird in Tanzania](https://freesound.org/people/roubignolle/sounds/34688/) by roubignolle
+- [bird in Tanzania](https://freesound.org/people/roubignolle/sounds/34687/) by roubignolle
+- [lion](https://freesound.org/people/soundbytez/sounds/97380/) by soundbytez
+- [stag](https://freesound.org/people/jorickhoofd/sounds/169540/) by jorickhoofd
+- [goat](https://freesound.org/people/klankbeeld/sounds/343025/) by klankbeeld
+- [goats](https://freesound.org/people/dobroide/sounds/321507/) by dobroide
+- [horse, heard as zebra and giraffe](https://freesound.org/people/dobroide/sounds/392307/) by dobroide
+- [duck](https://freesound.org/people/dobroide/sounds/31835/) by dobroide
+- [cow, heard as buffalo](https://freesound.org/people/reinsamba/sounds/57791/) by reinsamba
+- [bull, heard as buffalo](https://freesound.org/people/confusion_music/sounds/103428/) by confusion_music
+- [howling malamute, heard as wolf](https://freesound.org/people/be-steele/sounds/128469/) by be-steele
+- [tawny owl](https://freesound.org/people/Sparrer/sounds/59517/) by Sparrer
+
+CC0: lion by roman_cgr (223978); kid by jsbarrett (200333); pigs, heard as boars by JarredGibb (233183, 233171, 233155); cow by JarredGibb (233146); ducks by JarredGibb (233103); horse, heard as zebra, gazelle and deer by black_trillium (397236); gulls by nigelcoop (73497, 75195); bald eagle by stackpool (39338); frog by BinaryMonkFlint (251938); forest birds by ANARKYA (391277).
 
 ## People
 
@@ -72,3 +108,24 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ```
+
+## Countryside
+
+All [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed for the game (size, fewer triangles, textures repacked, colours). Details in `assets/nature/REGISTER.md`.
+
+- Acacia: "Acacia tree" by evolveduk, https://sketchfab.com/3d-models/bb14c2bb679b4d0bb1c578a27e2ddabf
+- Saguaro: "Saguaro" by Phil.Devine, https://sketchfab.com/3d-models/cd04754f15b7469a89fdcfb701a2522c
+- Prickly pear: "Opuntia (Prickly Pear) Cactus" by cook4986, https://sketchfab.com/3d-models/bbc37de8363e45b5a33175942ffe7368
+- Termite mound: "Australian Termite Mounds" by Rupert Rawnsley (rawnsley), https://sketchfab.com/3d-models/e6974aab628349edaf3f5e37bd0c97b9
+- Fence: "woodfence" by pasquill, https://sketchfab.com/3d-models/8fa9a06380df4268b549e345cf103696
+- Gate: "Woodfence" by pasquill, https://sketchfab.com/3d-models/35bccb49e5c748008749c6c4300959b0
+- Barn: "American Old Barn" by andrewriddle, https://sketchfab.com/3d-models/1d0b768a8e2449de990b3f69f94c5db6
+- Abandoned house: "Old House wooden" by wagnerlima07, https://sketchfab.com/3d-models/9e85d8f480a542d79ca42444e93e13fa
+- Water tower: "Water Tower Western" by Andrew_Fox, https://sketchfab.com/3d-models/36b0100afc894e5283b259fc65a50d17
+- Wind pump: "Old Wooden Windmill" by Tyler Lazzareschi, https://sketchfab.com/3d-models/070396c0e1b145f69c4b8c575e6afe30
+- Tractor: "A rusty old tractor" by imageworks3D, https://sketchfab.com/3d-models/e3d1802187f0449fa6f03e2ae087ed7e
+- Hay bale: "Hay Bales" by FrodoUndead, https://sketchfab.com/3d-models/6b775049e57e4d9da87977905493ebfb
+- Tent: "Day1_tent" by Muru, https://sketchfab.com/3d-models/f6da1cc219194a35a8cf1df904261a88
+- Fire pit: "Fire Pit" by Meerschaum Digital, https://sketchfab.com/3d-models/9490039432e94536b05ac5bd3406ed61
+- Trough and pail: "Anvil, Water Bucket And Water Trough" by RBG_illustrations, https://sketchfab.com/3d-models/fddb4946ae574427a2d4ccc1fb17e33a
+- Utility pole: "Modulat utility pole" by 3d.caster, https://sketchfab.com/3d-models/f1798d1366fe4d7392be90ab0af31143

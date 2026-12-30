@@ -1,0 +1,634 @@
+{
+  "note": "Every song: where it comes from, its licence, where the game plays it. Packed from the original downloads with tools/pack-music.sh; volume is matched at playback.",
+  "songs": [
+    {
+      "file": "menu/funked_up.webm",
+      "title": "Funked Up",
+      "creator": "Joth",
+      "source": "https://opengameart.org/content/funked-up",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "main menu"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "b8b5e82b6515e918fbc7f65073b2be896404fdd785af6f6cb85143891610364c"
+    },
+    {
+      "file": "radio/retro_drive/empty_stretch.webm",
+      "title": "Empty Stretch",
+      "creator": "Zane Little Music",
+      "source": "https://opengameart.org/content/empty-stretch",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "radio: Retro Drive"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "ed6c18f80e2b0230b62c8934fd8d1d32c5a3ca9ae9e9b62f73a473c117fc36f9"
+    },
+    {
+      "file": "radio/retro_drive/barriers.webm",
+      "title": "Barriers",
+      "creator": "Zane Little Music",
+      "source": "https://opengameart.org/content/barriers",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "radio: Retro Drive"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "d458507157d51d95c76b10f1d48ae8b7eaf06843d68e4f124f50900f0ea2421d"
+    },
+    {
+      "file": "radio/west_coast_fm/west_coast_background.webm",
+      "title": "West Coast Background Music",
+      "creator": "saavane",
+      "source": "https://pixabay.com/music/beats-west-coast-background-music-138501/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "52997f777e6624ec7cd637b6854c88aac7e879e2532f44b9117e993d5ccfa901"
+    },
+    {
+      "file": "radio/west_coast_fm/on_the_ride.webm",
+      "title": "On The Ride",
+      "creator": "OctoSound",
+      "source": "https://pixabay.com/music/funk-on-the-ride-173724/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "43643c3c7aaf31a6196b1e2e8c9907ab14594915d88281530ebd5bfd94ef1d45"
+    },
+    {
+      "file": "radio/west_coast_fm/west_coast.webm",
+      "title": "West Coast",
+      "creator": "ArtIssizm",
+      "source": "https://pixabay.com/music/trap-west-coast-201590/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "5f750b6685b122c4c97c8bbad88c260659aa10da26265b4de4ebdfd93a86bc9d"
+    },
+    {
+      "file": "radio/west_coast_fm/ds_tales.webm",
+      "title": "DS Tales (Cinematic West Coast Rap Jam)",
+      "creator": "Kond1",
+      "source": "https://pixabay.com/music/beats-ds-tales-cinematic-west-coast-rap-jam-193603/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "ebc4c69ac7c883c4e8b028811450769ef9b553d62c412e0ce1d62dc5827c200d"
+    },
+    {
+      "file": "radio/west_coast_fm/eccentric_gfunk.webm",
+      "title": "Eccentric West Coast Hip Hop",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-eccentric-west-coast-hip-hop-381601/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "14d6006d950893e9e14c593525cdc2009e8c680737320e345e470852842ac815"
+    },
+    {
+      "file": "radio/west_coast_fm/natural_gfunk.webm",
+      "title": "Natural West Coast Hip Hop",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-natural-west-coast-hip-hop-381617/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "b480ec7d775b8cb620e962799aa39ea4c144e7baed9e513435e2f36566ddfd9f"
+    },
+    {
+      "file": "radio/west_coast_fm/cruising_gfunk.webm",
+      "title": "Cruising West Coast Hip Hop",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-cruising-west-coast-hip-hop-381610/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "ad2e2743e5f73b12c5914c7055569509f7a9f06326724cc7b8b4e5d0dded8129"
+    },
+    {
+      "file": "radio/west_coast_fm/west_coast_cruising.webm",
+      "title": "West Coast Cruising",
+      "creator": "catch22music",
+      "source": "https://pixabay.com/music/beats-west-coast-cruising-381618/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "11005512c441cf1cc4de02a95b3472dc1f4e03062d22d21987286deae5f16384"
+    },
+    {
+      "file": "radio/west_coast_fm/gfunk_shake.webm",
+      "title": "EPIC West Coast G Funk Type Beat Shake",
+      "creator": "5XBeatz",
+      "source": "https://pixabay.com/music/beats-epic-west-coast-g-funk-type-beat-shake-210671/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: West Coast FM"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "544ae0284ffc291047fcaf5d4c735496b38d870a80869e76d95d8ce419dd6d28"
+    },
+    {
+      "file": "radio/sunset_radio/sunset_drive.webm",
+      "title": "Sunset Drive",
+      "creator": "SoulProdMusic",
+      "source": "https://pixabay.com/music/synthwave-sunset-drive-synthwave-hip-hop-instrumental-beat-242045/",
+      "licence": "Pixabay Content License, https://pixabay.com/service/license-summary/",
+      "context": [
+        "radio: Sunset Radio"
+      ],
+      "downloaded": "2026-12-26",
+      "edit": "Packed to Opus.",
+      "sha256": "6b321e9971b6f4da0af505c1a80715b2794d741143bdee9dad74b59c505da7fd"
+    },
+    {
+      "file": "radio/adrenaline/the_wind_is_rising.webm",
+      "title": "The Wind Is Rising",
+      "creator": "Pipe Choir",
+      "source": "https://freemusicarchive.org/music/Pipe_Choir/Pipe_Choir/The_Wind_Is_Rising/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"The Wind Is Rising\" by Pipe Choir, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE",
+        "events: speed"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 0-240 s of the original, 6 s fade at the end.",
+      "sha256": "c065330e558d9fafc54522d279037a00b6a1264aee59224cc6ae289b220e4553"
+    },
+    {
+      "file": "radio/adrenaline/run_away.webm",
+      "title": "Run Away",
+      "creator": "The New Valleys",
+      "source": "https://freemusicarchive.org/music/The_New_Valleys/Middle_of_Nowhere/01_Run_Away/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Run Away\" by The New Valleys, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "6f05abf379b1d2a3aec515790826db7e854a7c34b42b885e7604e952f0ff5555"
+    },
+    {
+      "file": "radio/adrenaline/violence.webm",
+      "title": "_violence",
+      "creator": "Avantist",
+      "source": "https://freemusicarchive.org/music/avantist/terasoma-ep/violence/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"_violence\" by Avantist, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "b2da64bb66b6d85096f5d0f5370df9b409199ed04a23bf15093958071ce3d672"
+    },
+    {
+      "file": "radio/adrenaline/holding_me_down.webm",
+      "title": "Holding Me Down",
+      "creator": "Jon Worthy and the Bends",
+      "source": "https://freemusicarchive.org/music/Jon_Worthy_and_the_Bends/Only_A_Dream/Holding_Me_Down/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Holding Me Down\" by Jon Worthy and the Bends, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "09282399a6d193361f96bd082a1bd895895782979bbf3ef773446fcb5becdaaf"
+    },
+    {
+      "file": "radio/adrenaline/the_plane.webm",
+      "title": "The Plane",
+      "creator": "Normcore",
+      "source": "https://freemusicarchive.org/music/Normcore/Neighbors/The_Plane/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"The Plane\" by Normcore, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 0-236 s of the original, 7 s fade at the end.",
+      "sha256": "8157a92962f9bd4eff7d43bc5958703c59a576e70c596a5373cac26b0a9fcc53"
+    },
+    {
+      "file": "radio/adrenaline/fadgog.webm",
+      "title": "Fadgog",
+      "creator": "Pipe Choir",
+      "source": "https://freemusicarchive.org/music/Pipe_Choir/american-dream/fadgog/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Fadgog\" by Pipe Choir, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE",
+        "events: speed"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "cba8b17d459a6a5554c3b43a944297f5156fe170553933246a49ed8e6d147153"
+    },
+    {
+      "file": "radio/adrenaline/destroying_the_evidence.webm",
+      "title": "Destroying the Evidence",
+      "creator": "Semaphore",
+      "source": "https://freemusicarchive.org/music/Semaphore/All_Too_Robot/Destroying_the_Evidence/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Destroying the Evidence\" by Semaphore, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 0-236 s of the original, 7 s fade at the end.",
+      "sha256": "c8339fcd303c4b03daac900e373ce0967d524831f5b29da3e004dca28d4dba2b"
+    },
+    {
+      "file": "radio/adrenaline/boogeyman.webm",
+      "title": "Boogeyman",
+      "creator": "The Zombie Dandies",
+      "source": "https://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_12_Boogeyman/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Boogeyman\" by The Zombie Dandies, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE",
+        "events: dirt"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "53bf04bbd8d9221abd2ebf4829788a33e4fabdace8297a7f4c26ac20dd5c8a96"
+    },
+    {
+      "file": "radio/adrenaline/only_life.webm",
+      "title": "Only Life",
+      "creator": "Seth Power",
+      "source": "https://freemusicarchive.org/music/Seth_Power/Magnolia_Soul_-_EP/Only_Life/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Only Life\" by Seth Power, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 0-236 s of the original, 7 s fade at the end.",
+      "sha256": "6068e3c7f79a22a014b351767c7633d86a7a85c7fb7757dbd71e95ee74ff1bf6"
+    },
+    {
+      "file": "radio/adrenaline/time_will_fail_us.webm",
+      "title": "Time Will Fail Us",
+      "creator": "Troigo",
+      "source": "https://freemusicarchive.org/music/troigo/time-will-fail-us-ep/time-will-fail-us/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Time Will Fail Us\" by Troigo, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "a1488f785c7936a2c9fc46a193b28b24d22d138d60cbca83fdd3bd6d19603780"
+    },
+    {
+      "file": "radio/adrenaline/acadia.webm",
+      "title": "Acadia",
+      "creator": "Shibuya Terminal",
+      "source": "https://freemusicarchive.org/music/shibuya-terminal/short-fiction/acadia/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Acadia\" by Shibuya Terminal, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "643921bdca7030ce13b036b5d2b5d10012f2d00c42468d00825637629e994426"
+    },
+    {
+      "file": "radio/adrenaline/on_wire.webm",
+      "title": "On Wire",
+      "creator": "Portrayal",
+      "source": "https://freemusicarchive.org/music/Portrayal/to-the-black-sea/on-wire/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"On Wire\" by Portrayal, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "dc88d4a85e94924f1ef1be9d2a5a4b288073c160578c2ebda54ba99caebcb290"
+    },
+    {
+      "file": "radio/adrenaline/american_dream.webm",
+      "title": "American Dream",
+      "creator": "Pipe Choir",
+      "source": "https://freemusicarchive.org/music/Pipe_Choir/american-dream/american-dream-1/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"American Dream\" by Pipe Choir, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 0-215.5 s of the original.",
+      "sha256": "2b2738e0a7b84e4a9c577a7ead6e3bd9668383e194f56b91af4a46e23c1a0346"
+    },
+    {
+      "file": "radio/adrenaline/full_throttle.webm",
+      "title": "Full Throttle",
+      "creator": "Vlad Annenkov",
+      "source": "https://freemusicarchive.org/music/vlad-annenkov/single/party-rock-full-throttlemp3/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Full Throttle\" by Vlad Annenkov, CC BY 4.0",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "b2189ee2588c286c44f7c08d29b728cba4bbaf3262a97e58588a5fbb95410afb"
+    },
+    {
+      "file": "radio/adrenaline/hot_roadway.webm",
+      "title": "Hot Roadway [Remake]",
+      "creator": "MintoDog",
+      "source": "https://opengameart.org/content/hot-roadway-remake",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "radio: ADRENALINE"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "ac480ba6a22c98ae66c3a0dfe24420bb3991e2620c5366d3d798f5e6d52b8dec"
+    },
+    {
+      "file": "menu/carry_on.webm",
+      "title": "Carry On",
+      "creator": "The New Valleys",
+      "source": "https://freemusicarchive.org/music/The_New_Valleys/Middle_of_Nowhere/05_Carry_On/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Carry On\" by The New Valleys, CC BY 4.0",
+      "context": [
+        "main menu"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "b7d630b5156cdea008a51fa4b58d56ac127319bae6a054542bb70244ad78640f"
+    },
+    {
+      "file": "menu/fire.webm",
+      "title": "Fire",
+      "creator": "Seth Power",
+      "source": "https://freemusicarchive.org/music/Seth_Power/Magnolia_Soul_-_EP/Fire_1416/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Fire\" by Seth Power, CC BY 4.0",
+      "context": [
+        "main menu"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "c0330e1533882c1bf54f8390dd8de978f1df407369307ad8cd4deec525b5ed44"
+    },
+    {
+      "file": "menu/reason.webm",
+      "title": "Reason",
+      "creator": "The New Valleys",
+      "source": "https://freemusicarchive.org/music/The_New_Valleys/Middle_of_Nowhere/06_Reason/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Reason\" by The New Valleys, CC BY 4.0",
+      "context": [
+        "main menu"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "be593ba3a48815c4f5e0fc6d41e61aa4f717d98f18b9388bcbba0ef7459339c6"
+    },
+    {
+      "file": "menu/the_good_brother.webm",
+      "title": "The Good Brother",
+      "creator": "Pipe Choir",
+      "source": "https://freemusicarchive.org/music/Pipe_Choir/the-brightside-of-the-moon/the-good-brother/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"The Good Brother\" by Pipe Choir, CC BY 4.0",
+      "context": [
+        "main menu"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 0-230 s of the original, 7 s fade at the end.",
+      "sha256": "6e14091bd2478ff14b45d444baa5843da5ef1ec0156a8dabb60aafabe8d7dae5"
+    },
+    {
+      "file": "race/black_rock.webm",
+      "title": "Black Rock",
+      "creator": "marcelofg55",
+      "source": "https://opengameart.org/content/black-rock",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Black Rock\" by marcelofg55, CC BY 4.0",
+      "context": [
+        "events: dirt"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "a2df500c0ba7cdc5df04cd96e3ee23023a06b88bad38cc4d7e87f5d75bc61035"
+    },
+    {
+      "file": "race/autothanatomobile.webm",
+      "title": "Autothanatomobile",
+      "creator": "Lemon Knife",
+      "source": "https://freemusicarchive.org/music/lemon-knife/reptile-wisdom-ep/autothanatomobile/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Autothanatomobile\" by Lemon Knife, CC BY 4.0",
+      "context": [
+        "events: dirt"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "1a629304000a374af01d241a9cda5b27cffef9873c6a2e1d7477296f3eb21830"
+    },
+    {
+      "file": "race/when_time_has_come.webm",
+      "title": "When time has come",
+      "creator": "Alexandr Zhelanov",
+      "source": "https://opengameart.org/content/post-punk-style-more-music-inside",
+      "licence": "CC BY 3.0, https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "\"When time has come\" by Alexandr Zhelanov, CC BY 3.0",
+      "context": [
+        "events: dirt"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "b27c03c794be331b613e5150bc70fe84cff6014537c1c4b34f686478e26f0a46"
+    },
+    {
+      "file": "race/street_justice.webm",
+      "title": "Street Justice",
+      "creator": "Dan Knoflicek (Macro)",
+      "source": "https://opengameart.org/content/street-justice",
+      "licence": "CC BY 3.0, https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "\"Street Justice\" by Dan Knoflicek (Macro), CC BY 3.0",
+      "context": [
+        "events: dirt"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "14eb8bf477b58e1bb431b57d63e2f6143e15fb3b0f8030f602605f23fda854d8"
+    },
+    {
+      "file": "race/hot_roadway_climax.webm",
+      "title": "Hot Roadway [Remake], Climax",
+      "creator": "MintoDog",
+      "source": "https://opengameart.org/content/hot-roadway-remake",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "events: speed"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "23a5b8ae864b1f04462c1d81ab763226953d082c8436203ca8a832bcf59042f7"
+    },
+    {
+      "file": "race/speed_racing.webm",
+      "title": "Speed Racing",
+      "creator": "Vlad Annenkov",
+      "source": "https://freemusicarchive.org/music/vlad-annenkov/single/california-pop-punk-speed-racingmp3/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Speed Racing\" by Vlad Annenkov, CC BY 4.0",
+      "context": [
+        "events: speed"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "dd20165e22d801bb31adae7d97d8cd476e59002e1fe937eece662250b87ff270"
+    },
+    {
+      "file": "race/echo_of_heroes.webm",
+      "title": "Echo of Heroes",
+      "creator": "Vlad Annenkov",
+      "source": "https://freemusicarchive.org/music/vlad-annenkov/single/energy-sport-rock-echo-of-heroesmp3/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Echo of Heroes\" by Vlad Annenkov, CC BY 4.0",
+      "context": [
+        "events: speed"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "207d6eb412a9fa84e5af7f0111330c4c54a9460281c05ff2cfad0dc37a1a1f54"
+    },
+    {
+      "file": "race/galaxy_ii.webm",
+      "title": "Galaxy II",
+      "creator": "VocalMix",
+      "source": "https://opengameart.org/content/galaxy-ii",
+      "licence": "OGA-BY 3.0, https://static.opengameart.org/OGA-BY-3.0.txt",
+      "attribution": "\"Galaxy II\" by VocalMix, OGA-BY 3.0",
+      "context": [
+        "events: speed"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 0-216 s of the original, 6 s fade at the end.",
+      "sha256": "a35591e9c9f422510735c15c36e38d57de6687ce4e6edd6ac1f58983268d5ee5"
+    },
+    {
+      "file": "race/plomo.webm",
+      "title": "Plomo",
+      "creator": "LushoGames",
+      "source": "https://opengameart.org/content/plomo",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "events: style"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "9d7e655bfaac072891d37f71f0fce24d08459ec0c07d88e0c9075056dfd742f3"
+    },
+    {
+      "file": "race/action_track.webm",
+      "title": "Action Track",
+      "creator": "LushoGames",
+      "source": "https://opengameart.org/content/action-track",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "events: style"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "20546b04d5a047639ad46e2cd6d08439247653c040c9c02e8b38491c05c95c9e"
+    },
+    {
+      "file": "race/rnb_rock_fusion.webm",
+      "title": "R&B Rock Fusion Song!",
+      "creator": "Lukarikid",
+      "source": "https://opengameart.org/content/rb-rock-fusion-song-1",
+      "licence": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+      "context": [
+        "events: style"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "8d8434820875775cab7cf7b97f7d84b3685ecbecead40947d877e4c7f3fbda6d"
+    },
+    {
+      "file": "race/trem_tram.webm",
+      "title": "Trem Tram",
+      "creator": "Pipe Choir",
+      "source": "https://freemusicarchive.org/music/Pipe_Choir/the-brightside-of-the-moon/trem-tram/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Trem Tram\" by Pipe Choir, CC BY 4.0",
+      "context": [
+        "events: style"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus.",
+      "sha256": "fac08201f46865ac7447f8a10646f44b25f3920a6d14c02777d3f0494c669c3d"
+    },
+    {
+      "file": "race/the_contract.webm",
+      "title": "The Contract",
+      "creator": "The IMG",
+      "source": "https://freemusicarchive.org/music/The_IMG/Kaleidoscope_1819/Contract_1591/",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"The Contract\" by The IMG, CC BY 4.0",
+      "context": [
+        "events: style"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. The first 2.6 s are left out.",
+      "sha256": "256546c28aa983c83094e9abf9451e90ca8adf005aeebd9da9cd5de83141476d"
+    },
+    {
+      "file": "scene/frivolous_hero.webm",
+      "title": "Frivolous Hero",
+      "creator": "Alexandr Zhelanov",
+      "source": "https://opengameart.org/content/frivolous-hero",
+      "licence": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Frivolous Hero\" by Alexandr Zhelanov, CC BY 4.0",
+      "context": [
+        "scene: the last jump"
+      ],
+      "downloaded": "2026-12-30",
+      "edit": "Packed to Opus. Cut to 112.3-149 s of the original, 2.5 s fade at the end. The quiet part before the high point is raised in volume.",
+      "sha256": "53959d8c68703d83e4c5f6d91b11d9ef2f1bf4640e99e43ec8566bb4098272bf"
+    }
+  ]
+}

@@ -12,7 +12,7 @@
 <link rel="icon" href="./icons/192.png">
 <link rel="apple-touch-icon" href="./icons/180.png">
 <style>#intro{z-index:20;color:#fff;pointer-events:none;background:#000;place-items:center;animation:.3s 1.75s forwards curtain;display:grid;position:fixed;inset:0}#intro svg{fill:#fff;opacity:0;width:min(62vw,560px);max-height:46vh;animation:1.75s both card}#intro p{left:max(20px,env(safe-area-inset-left));right:max(20px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));text-align:center;color:#b4b4b4;opacity:0;max-width:76ch;margin:0 auto;font:400 13px/1.4 system-ui,sans-serif;animation:1.75s both card;position:absolute}@keyframes card{0%,to{opacity:0}20%,80%{opacity:1}}@keyframes curtain{to{opacity:0}}</style>
-  <script type="module" crossorigin src="./assets/index-BIQjF27b.js"></script>
+  <script type="module" crossorigin src="./assets/index-AygAAe9x.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-C7_mXvOr.css">
 </head>
 <body>
